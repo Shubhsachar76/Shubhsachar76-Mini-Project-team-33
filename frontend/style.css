@@ -1,0 +1,44 @@
+/*
+ * 1. Custom Scrollbar Styling
+ * This is necessary because Tailwind does not provide utility classes for scrollbar customization.
+ */
+.custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+    background-color: #a0aec0; /* A light grey for subtlety */
+    border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+    background: #edf2f7;
+}
+
+/* * 2. User Message Bubble Styling
+ * These classes are referenced in the JavaScript to display user messages 
+ * aligned right and styled with the main Indigo theme.
+ */
+
+/* Alignment wrapper for positioning the bubble to the right */
+.user-message-container {
+    display: flex;
+    justify-content: flex-end; 
+}
+
+/* The actual message bubble style */
+.user-message-bubble {
+    /* p-3 equivalent */
+    padding: 0.75rem; 
+    /* rounded-lg equivalent */
+    border-radius: 0.5rem; 
+    /* Light shadow for lift */
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+    
+    max-width: 80%;
+    
+    /* Matching the indigo-600 theme from the header */
+    background-color: #4f46e5; 
+    color: white;
+}
